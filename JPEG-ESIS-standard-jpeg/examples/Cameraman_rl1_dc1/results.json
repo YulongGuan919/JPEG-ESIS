@@ -1,0 +1,73 @@
+{
+  "profile": {
+    "t": 2,
+    "s": 4,
+    "k1": 4,
+    "k2": 6,
+    "n": 8,
+    "ac_band_ends": [
+      10,
+      32,
+      63
+    ]
+  },
+  "results": [
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "core_count": 2,
+      "total_count": 4,
+      "status": "progressive",
+      "ac_prefix": 10,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 175.0057830810547,
+      "psnr_to_input": 25.738204916151837,
+      "recovery_seconds": 0.4617041000165045,
+      "image": "recoveries/core2_total4_ids_1_2_5_6/recover.png"
+    },
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "core_count": 2,
+      "total_count": 5,
+      "status": "progressive",
+      "ac_prefix": 32,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 40.18009948730469,
+      "psnr_to_input": 32.16196310233029,
+      "recovery_seconds": 0.5461908001452684,
+      "image": "recoveries/core2_total5_ids_1_2_5_6_7/recover.png"
+    },
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "core_count": 2,
+      "total_count": 6,
+      "status": "complete",
+      "ac_prefix": 63,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 0.0,
+      "psnr_to_input": 43.65304582572831,
+      "recovery_seconds": 0.6353917000815272,
+      "image": "recoveries/core2_total6_ids_1_2_5_6_7_8/recover.png"
+    }
+  ],
+  "input_name": "Cameraman.bmp",
+  "preparation_seconds": 0.06988970004022121,
+  "sharing_seconds": 0.6392012997530401
+}

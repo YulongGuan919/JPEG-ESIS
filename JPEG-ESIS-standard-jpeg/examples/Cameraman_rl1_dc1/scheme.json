@@ -1,0 +1,1022 @@
+{
+  "version": "strict-conjunctive-progressive-jpeg-v2",
+  "profile": {
+    "t": 2,
+    "s": 4,
+    "k1": 4,
+    "k2": 6,
+    "n": 8,
+    "ac_band_ends": [
+      10,
+      32,
+      63
+    ]
+  },
+  "shape": [
+    256,
+    256,
+    3
+  ],
+  "alpha": 1.0,
+  "encrypt_rle": true,
+  "encrypt_dc": true,
+  "plans": [
+    {
+      "threshold": 4,
+      "width": 4,
+      "modulus": 19,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          3,
+          12
+        ],
+        [
+          0,
+          0,
+          12,
+          8
+        ],
+        [
+          0,
+          0,
+          6,
+          5
+        ],
+        [
+          0,
+          0,
+          9,
+          7
+        ],
+        [
+          0,
+          0,
+          9,
+          13
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000364,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m4.json"
+      }
+    },
+    {
+      "threshold": 4,
+      "width": 5,
+      "modulus": 37,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          16,
+          10
+        ],
+        [
+          0,
+          0,
+          12,
+          26
+        ],
+        [
+          0,
+          0,
+          30,
+          27
+        ],
+        [
+          0,
+          0,
+          12,
+          23
+        ],
+        [
+          0,
+          0,
+          25,
+          13
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000375,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m5.json"
+      }
+    },
+    {
+      "threshold": 4,
+      "width": 6,
+      "modulus": 67,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          16,
+          3
+        ],
+        [
+          0,
+          0,
+          28,
+          61
+        ],
+        [
+          0,
+          0,
+          51,
+          42
+        ],
+        [
+          0,
+          0,
+          8,
+          37
+        ],
+        [
+          0,
+          0,
+          22,
+          51
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.00037,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m6.json"
+      }
+    },
+    {
+      "threshold": 4,
+      "width": 7,
+      "modulus": 131,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          16,
+          64
+        ],
+        [
+          0,
+          0,
+          60,
+          2
+        ],
+        [
+          0,
+          0,
+          98,
+          118
+        ],
+        [
+          0,
+          0,
+          94,
+          57
+        ],
+        [
+          0,
+          0,
+          10,
+          85
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000398,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m7.json"
+      }
+    },
+    {
+      "threshold": 4,
+      "width": 8,
+      "modulus": 285,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          16,
+          64
+        ],
+        [
+          0,
+          0,
+          61,
+          203
+        ],
+        [
+          0,
+          0,
+          18,
+          43
+        ],
+        [
+          0,
+          0,
+          44,
+          199
+        ],
+        [
+          0,
+          0,
+          232,
+          225
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.00051,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m8.json"
+      }
+    },
+    {
+      "threshold": 4,
+      "width": 9,
+      "modulus": 529,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8
+        ],
+        [
+          1,
+          3,
+          5,
+          15
+        ],
+        [
+          1,
+          4,
+          16,
+          64
+        ],
+        [
+          0,
+          0,
+          483,
+          396
+        ],
+        [
+          0,
+          0,
+          9,
+          293
+        ],
+        [
+          0,
+          0,
+          266,
+          187
+        ],
+        [
+          0,
+          0,
+          387,
+          454
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 142,
+        "unauthorized_coalitions": 114,
+        "authorized_boundary_checks": 53,
+        "unauthorized_boundary_checks": 28,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000473,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k4_n8_m9.json"
+      }
+    },
+    {
+      "threshold": 5,
+      "width": 4,
+      "modulus": 19,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          3
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          2
+        ],
+        [
+          1,
+          4,
+          3,
+          12,
+          5
+        ],
+        [
+          0,
+          0,
+          7,
+          1,
+          7
+        ],
+        [
+          0,
+          0,
+          12,
+          6,
+          15
+        ],
+        [
+          0,
+          0,
+          6,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          13,
+          11,
+          1
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 89,
+        "unauthorized_coalitions": 167,
+        "authorized_boundary_checks": 52,
+        "unauthorized_boundary_checks": 53,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000604,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k5_n8_m4.json"
+      }
+    },
+    {
+      "threshold": 5,
+      "width": 5,
+      "modulus": 37,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          17
+        ],
+        [
+          1,
+          4,
+          16,
+          10,
+          13
+        ],
+        [
+          0,
+          0,
+          2,
+          7,
+          11
+        ],
+        [
+          0,
+          0,
+          24,
+          18,
+          22
+        ],
+        [
+          0,
+          0,
+          23,
+          29,
+          14
+        ],
+        [
+          0,
+          0,
+          22,
+          5,
+          23
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 89,
+        "unauthorized_coalitions": 167,
+        "authorized_boundary_checks": 52,
+        "unauthorized_boundary_checks": 53,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000613,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k5_n8_m5.json"
+      }
+    },
+    {
+      "threshold": 5,
+      "width": 6,
+      "modulus": 67,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          17
+        ],
+        [
+          1,
+          4,
+          16,
+          3,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          47,
+          51
+        ],
+        [
+          0,
+          0,
+          56,
+          37,
+          61
+        ],
+        [
+          0,
+          0,
+          58,
+          39,
+          48
+        ],
+        [
+          0,
+          0,
+          13,
+          5,
+          43
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 89,
+        "unauthorized_coalitions": 167,
+        "authorized_boundary_checks": 52,
+        "unauthorized_boundary_checks": 53,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000673,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k5_n8_m6.json"
+      }
+    },
+    {
+      "threshold": 5,
+      "width": 7,
+      "modulus": 131,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          17
+        ],
+        [
+          1,
+          4,
+          16,
+          64,
+          6
+        ],
+        [
+          0,
+          0,
+          7,
+          39,
+          106
+        ],
+        [
+          0,
+          0,
+          88,
+          3,
+          93
+        ],
+        [
+          0,
+          0,
+          16,
+          28,
+          67
+        ],
+        [
+          0,
+          0,
+          33,
+          111,
+          4
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 89,
+        "unauthorized_coalitions": 167,
+        "authorized_boundary_checks": 52,
+        "unauthorized_boundary_checks": 53,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000618,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k5_n8_m7.json"
+      }
+    },
+    {
+      "threshold": 5,
+      "width": 8,
+      "modulus": 285,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          16
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          17
+        ],
+        [
+          1,
+          4,
+          16,
+          64,
+          29
+        ],
+        [
+          0,
+          0,
+          196,
+          211,
+          57
+        ],
+        [
+          0,
+          0,
+          214,
+          165,
+          38
+        ],
+        [
+          0,
+          0,
+          104,
+          61,
+          35
+        ],
+        [
+          0,
+          0,
+          138,
+          40,
+          89
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 89,
+        "unauthorized_coalitions": 167,
+        "authorized_boundary_checks": 52,
+        "unauthorized_boundary_checks": 53,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000625,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k5_n8_m8.json"
+      }
+    },
+    {
+      "threshold": 6,
+      "width": 4,
+      "modulus": 19,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          3,
+          6
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          2,
+          6
+        ],
+        [
+          1,
+          4,
+          3,
+          12,
+          5,
+          7
+        ],
+        [
+          0,
+          0,
+          8,
+          4,
+          7,
+          12
+        ],
+        [
+          0,
+          0,
+          8,
+          12,
+          8,
+          6
+        ],
+        [
+          0,
+          0,
+          3,
+          10,
+          4,
+          12
+        ],
+        [
+          0,
+          0,
+          6,
+          7,
+          10,
+          15
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 37,
+        "unauthorized_coalitions": 219,
+        "authorized_boundary_checks": 28,
+        "unauthorized_boundary_checks": 52,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000766,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k6_n8_m4.json"
+      }
+    },
+    {
+      "threshold": 6,
+      "width": 5,
+      "modulus": 37,
+      "matrix": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4,
+          8,
+          16,
+          5
+        ],
+        [
+          1,
+          3,
+          5,
+          15,
+          17,
+          22
+        ],
+        [
+          1,
+          4,
+          16,
+          10,
+          13,
+          17
+        ],
+        [
+          0,
+          0,
+          0,
+          13,
+          8,
+          7
+        ],
+        [
+          0,
+          0,
+          22,
+          24,
+          31,
+          31
+        ],
+        [
+          0,
+          0,
+          27,
+          4,
+          31,
+          3
+        ],
+        [
+          0,
+          0,
+          6,
+          12,
+          7,
+          2
+        ]
+      ],
+      "validation": {
+        "method": "all_boundary_ranks_and_vandermonde_projection_proof",
+        "coalitions_covered": 256,
+        "authorized_coalitions": 37,
+        "unauthorized_coalitions": 219,
+        "authorized_boundary_checks": 28,
+        "unauthorized_boundary_checks": 52,
+        "boundary_failures": 0,
+        "first_failure": null,
+        "core_projection_verified": true,
+        "audit_seconds": 0.000629,
+        "source": "verified_disk_cache",
+        "generation_seconds": 0.0,
+        "search_attempts": 0,
+        "cache_path": "D:\\Users\\PC\\Documents\\ChatGPT\\图像加密（核心参与者的渐进式重构）\\work\\JPEG-ESIS-standard-jpeg\\rst\\standard_jpeg\\t2_s4_k1_4_k2_6_n8\\Cameraman_rl1_dc1\\access_plans\\strict_v1_t2_s4_k6_n8_m5.json"
+      }
+    }
+  ],
+  "experiment_id": "464b7021-2999-47f1-8ad2-ed62928b7350",
+  "payload_format": "8-bit baseline JPEG, 4:4:4 with JPEG-ESIS APP15"
+}

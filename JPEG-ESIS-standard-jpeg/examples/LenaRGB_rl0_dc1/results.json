@@ -1,0 +1,73 @@
+{
+  "profile": {
+    "t": 2,
+    "s": 4,
+    "k1": 4,
+    "k2": 6,
+    "n": 8,
+    "ac_band_ends": [
+      10,
+      32,
+      63
+    ]
+  },
+  "results": [
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "core_count": 2,
+      "total_count": 4,
+      "status": "progressive",
+      "ac_prefix": 10,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 44.16424814860026,
+      "psnr_to_input": 31.418889827968044,
+      "recovery_seconds": 3.869916099589318,
+      "image": "recoveries/core2_total4_ids_1_2_5_6/recover.png"
+    },
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6,
+        7
+      ],
+      "core_count": 2,
+      "total_count": 5,
+      "status": "progressive",
+      "ac_prefix": 32,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 8.647464752197266,
+      "psnr_to_input": 36.19024307924667,
+      "recovery_seconds": 4.91362400026992,
+      "image": "recoveries/core2_total5_ids_1_2_5_6_7/recover.png"
+    },
+    {
+      "receiver_ids": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8
+      ],
+      "core_count": 2,
+      "total_count": 6,
+      "status": "complete",
+      "ac_prefix": 63,
+      "coefficient_exact": true,
+      "mse_to_compressed_reference": 0.0,
+      "psnr_to_input": 37.57796858810398,
+      "recovery_seconds": 5.717942299786955,
+      "image": "recoveries/core2_total6_ids_1_2_5_6_7_8/recover.png"
+    }
+  ],
+  "input_name": "LenaRGB.bmp",
+  "preparation_seconds": 0.17255769995972514,
+  "sharing_seconds": 2.395362399984151
+}
